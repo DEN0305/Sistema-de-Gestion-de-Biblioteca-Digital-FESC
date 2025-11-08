@@ -1,0 +1,31 @@
+======================================================================
+          REPORTE MENSUAL - Biblioteca CentralDigital FESC
+                               Generado: 2025-11-07 23:08:56
+                    ======================================================================
+
+ESTADISTICAS GENERALES
+----------------------------------------------------------------------
+Total de libros en biblioteca: 5
+Libros disponibles: 3
+Libros prestados: 2
+Total de usuarios registrados: 2
+Categoría más popular: Ficción
+
+INFORMACION DE PRESTAMOS
+----------------------------------------------------------------------
+Préstamos activos: 1
+Préstamos vencidos: 0
+Préstamos históricos: 0
+Multas pendientes: $0
+
+
+DISTRIBUCION POR CATEGORIA
+----------------------------------------------------------------------
+Ciencia: 1 libros
+Ficción: 1 libros
+Historia: 2 libros
+Técnico: 1 libros
+
+======================================================================
+                           FIN DEL REPORTE
+                           ======================================================================

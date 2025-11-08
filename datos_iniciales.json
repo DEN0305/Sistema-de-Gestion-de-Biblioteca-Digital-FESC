@@ -1,0 +1,54 @@
+{
+  "libros": [
+    {
+      "isbn": "978-3-16148-410-0",
+      "titulo": "Cien Años de Soledad",
+      "autor": "Gabriel García Márquez",
+      "año_publicacion": 1967,
+      "categoria": "Ficción",
+      "disponible": true
+    },
+    {
+      "isbn": "978-0-13468-599-1",
+      "titulo": "Introducción a la Programación con Python",
+      "autor": "John Zelle",
+      "año_publicacion": 2016,
+      "categoria": "Técnico",
+      "disponible": true
+    },
+    {
+      "isbn": "978-8-49803-200-5",
+      "titulo": "Breve Historia del Tiempo",
+      "autor": "Stephen Hawking",
+      "año_publicacion": 1988,
+      "categoria": "Ciencia",
+      "disponible": true
+    },
+    {
+      "isbn": "978-1-40003-825-4",
+      "titulo": "Sapiens: De Animales a Dioses",
+      "autor": "Yuval Noah Harari",
+      "año_publicacion": 2011,
+      "categoria": "Historia",
+      "disponible": true
+    },
+    {
+      "isbn": "978-0-50051-366-8",
+      "titulo": "El Arte de la Guerra",
+      "autor": "Sun Tzu",
+      "año_publicacion": 2005,
+      "categoria": "Historia",
+      "disponible": false
+    }
+  ],
+  "usuarios": [
+    {
+      "nombre": "María González",
+      "email": "maria.gonzalez@ejemplo.com"
+    },
+    {
+      "nombre": "Carlos Rodríguez",
+      "email": "carlos.rodriguez@ejemplo.com"
+    }
+  ]
+}
